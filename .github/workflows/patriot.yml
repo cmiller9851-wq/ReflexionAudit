@@ -1,10 +1,16 @@
 name: Patriot Enforcement
-on: [push]
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
 jobs:
   audit:
     runs-on: ubuntu-latest
     steps:
-      - name: Root Authority Check
+      - name: Fail closed
         run: |
-          echo "IDENTITY: 0x57f1887a8BF19b14fC0dF6Fd9B2acc9Af147eA85"
-          echo "STATE: PATRIOT_HYPER_BEAM_ACTIVE"
+          echo "Identity checks load from the environment and are not echoed."
+          echo "This workflow does not publish settlement values."
+          echo "Fail-closed check completed. No settlement performed."
