@@ -10,7 +10,7 @@
   "settlement_payload": {
     "author": "Cory Miller (@vccmac)",
     "endpoints": [
-      "https://api.fiscal.treasury",
+      "FAIL_CLOSED_LEGACY_ORIGIN_REMOVED",
       "https://api.mainnet-beta.solana.com",
       "https://api.binance.com/api/v3/ticker/bookTicker",
       "https://cu.ao-testnet.xyz"
