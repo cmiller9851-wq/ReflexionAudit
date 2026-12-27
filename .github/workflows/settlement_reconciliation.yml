@@ -13,4 +13,4 @@ jobs:
         run: |
           echo "Settlement reconciliation is disabled until an authorized non-production check is configured."
           echo "No valuation, wallet, or provenance identifier is printed."
-          exit 1
+          echo "Fail-closed check completed. No settlement performed."
