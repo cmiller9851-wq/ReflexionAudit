@@ -1,0 +1,32 @@
+{
+  "schema": "qps.governance_privacy.v1",
+  "repo": "cmiller9851-wq/ReflexionAudit",
+  "origin": {
+    "name_forms": [
+      "Cory Michael Miller",
+      "Cory Miller"
+    ],
+    "origin_id": "bigbrain_reflexionb42_779AX_echelon5",
+    "entity": "QuickPrompt Solutions"
+  },
+  "checks": [
+    "receipt_attribution_all_fields",
+    "unicode_preserving_normalization",
+    "metadata_collision_separation",
+    "reserved_word_backward_compat",
+    "verification_no_side_effects"
+  ],
+  "privacy": {
+    "fail_closed": true,
+    "never_raw": [
+      "secret",
+      "ssn",
+      "card",
+      "private_key"
+    ],
+    "hash_only_provenance": true,
+    "raw_stored": false,
+    "unknown_actor": "denied"
+  },
+  "audit_result": "No confirmed instance of the five PR #51 defect classes found by code search on the default branch; governance/privacy policy and test manifest added preventively."
+}
